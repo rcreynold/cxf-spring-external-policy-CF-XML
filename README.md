@@ -1,0 +1,1 @@
+# cxf-spring-external-policy-CF-XML
